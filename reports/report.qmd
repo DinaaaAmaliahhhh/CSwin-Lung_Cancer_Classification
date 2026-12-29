@@ -26,6 +26,7 @@ acc = df_report.loc["accuracy", "precision"]
 print(f"Akurasi Uji (Test Accuracy): {acc:.4f} ({acc*100:.2f}%)")
 df_report.round(4)
 
+```
 ## Versi Perangkat Lunak
 ```{python}
 import sys, platform, numpy, pandas, sklearn, matplotlib, seaborn, yaml
@@ -38,4 +39,5 @@ print(f"Matplotlib   : {matplotlib.__version__}")
 print(f"Seaborn      : {seaborn.__version__}")
 print(f"PyYAML       : {yaml.__version__}")
 ```
+
 
