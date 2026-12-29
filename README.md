@@ -48,7 +48,7 @@ Any recent laptop or desktop can run the evaluation and reporting pipeline. No G
 
 **Experiment configuration.** Hyperparameters and paths are defined in `config.yaml` (seed `42`, image size `112 × 112`, batch size `32`, `100` epochs, learning rate `0.001`, split ratio `0.7 / 0.1 / 0.2`).
 
-**Data availability statement.** The CT-scan dataset used in this reproduction is publicly available via Kaggle (`subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented`). The training notebook, evaluation scripts, environment lockfile, and lightweight evaluation artifacts are available at [https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification) (code MIT).
+**Data availability statement.** The CT-scan dataset used in this reproduction is publicly available via Kaggle ([`subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented`](https://www.kaggle.com/datasets/subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented)). The training notebook, evaluation scripts, environment lockfile, and lightweight evaluation artifacts are available at [https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification) (code MIT).
 
 ## Repository contents
 
