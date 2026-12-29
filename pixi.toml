@@ -1,0 +1,21 @@
+[workspace]
+authors = ["Dinaliah <dinaaamaliah@gmail.com>"]
+channels = ['conda-forge']
+name = "CSwin-Lung_Cancer_Classification"
+platforms = ['linux-64']
+version = "0.1.0"
+
+[tasks]
+evaluate = "python scripts/evaluate_and_plot.py"
+report = "quarto render reports/report.qmd"
+reproduce = { depends-on = ["evaluate", "report"] }
+
+[dependencies]
+python = "3.12.*"
+numpy = ">=2.5.5,<3"
+pandas = ">=3.1.2,<4"
+scikit-learn = ">=1.10.0,<2"
+matplotlib = ">=3.11.2,<4"
+seaborn = ">=0.13.2,<0.14"
+pyyaml = ">=6.0.5,<7"
+quarto = ">=1.11.10,<2"

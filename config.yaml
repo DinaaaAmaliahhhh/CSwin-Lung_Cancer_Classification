@@ -1,0 +1,14 @@
+project_name: "C-Swin for Lung Cancer Classification Reproduction"
+dataset:
+  kaggle_slug: "subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented"
+   classes: ["Benign cases", "Malignant cases", "Normal cases"]
+training:
+  seed: 42
+  img_size: [112, 112]
+  batch_size: 32
+  epochs: 100
+  learning_rate: 0.001
+  split_ratio: [0.7, 0.1, 0.2]
+paths:
+  results_dir: "results"
+  figures_dir: "reports/figures"

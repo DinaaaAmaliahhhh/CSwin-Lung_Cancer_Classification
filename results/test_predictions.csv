@@ -1,0 +1,725 @@
+filename,y_true,y_pred,prob_Benign cases,prob_Malignant cases,prob_Normal cases
+Benign cases/Bengin case (10).jpg,0,0,0.9999573,2.2102078e-07,4.2486063e-05
+Benign cases/Bengin case (104).jpg,0,0,1.0,3.0463503e-09,2.5285978e-09
+Benign cases/Bengin case (110).jpg,0,0,1.0,4.995052e-08,3.5068362e-09
+Benign cases/Bengin case (111).jpg,0,0,0.9998932,2.2929089e-10,0.00010685414
+Benign cases/Bengin case (12).jpg,0,0,0.99996734,5.1927555e-07,3.222399e-05
+Benign cases/Bengin case (26).jpg,0,0,0.9926379,6.824407e-07,0.007361418
+Benign cases/Bengin case (3).jpg,0,0,0.999882,0.00010179181,1.61895e-05
+Benign cases/Bengin case (37).jpg,0,0,0.99986625,1.1408673e-06,0.00013251911
+Benign cases/Bengin case (4).jpg,0,0,1.0,3.5936156e-09,2.2803361e-09
+Benign cases/Bengin case (40).jpg,0,0,0.9886596,0.00976927,0.0015710981
+Benign cases/Bengin case (46).jpg,0,0,0.9987134,1.1590045e-05,0.0012750418
+Benign cases/Bengin case (47).jpg,0,0,0.9880498,0.0003191828,0.011631052
+Benign cases/Bengin case (49).jpg,0,0,0.9929974,7.223197e-05,0.006930355
+Benign cases/Bengin case (5).jpg,0,0,1.0,1.6466057e-08,3.4172538e-09
+Benign cases/Bengin case (60).jpg,0,0,0.9999999,2.7613285e-09,6.608122e-08
+Benign cases/Bengin case (70).jpg,0,0,0.99956745,6.304823e-05,0.00036945834
+Benign cases/Bengin case (75).jpg,0,0,0.99845564,0.00011451345,0.001429835
+Benign cases/Bengin case (78).jpg,0,0,0.9738496,3.2321295e-05,0.02611812
+Benign cases/Bengin case (80).jpg,0,0,0.98979634,2.8809561e-06,0.010200789
+Benign cases/Bengin case (81).jpg,0,0,0.9994276,7.2957526e-05,0.0004994865
+Benign cases/Bengin case (91).jpg,0,0,0.9638351,0.036123596,4.121259e-05
+Benign cases/Bengin case (94).jpg,0,0,0.9989743,5.016934e-05,0.00097553944
+Benign cases/Bengin case (98).jpg,0,0,0.9940335,0.001689619,0.0042768833
+Benign cases/auto_contrast (1).jpg,0,0,0.99998987,3.0101133e-11,1.00972175e-05
+Benign cases/auto_contrast (108).jpg,0,0,0.99996483,2.2600636e-05,1.25526285e-05
+Benign cases/auto_contrast (109).jpg,0,0,0.9978866,4.0385024e-07,0.0021130608
+Benign cases/auto_contrast (112).jpg,0,0,0.99998224,3.044969e-07,1.7424394e-05
+Benign cases/auto_contrast (115).jpg,0,0,0.9998908,1.85929e-08,0.000109191904
+Benign cases/auto_contrast (118).jpg,0,0,0.99542725,1.8857847e-08,0.004572666
+Benign cases/auto_contrast (119).jpg,0,0,0.999313,4.8044246e-08,0.00068700244
+Benign cases/auto_contrast (12).jpg,0,0,0.99993956,1.0073073e-08,6.0407412e-05
+Benign cases/auto_contrast (13).jpg,0,0,0.9998908,1.85929e-08,0.000109191904
+Benign cases/auto_contrast (14).jpg,0,0,0.99552023,0.0012538069,0.0032259116
+Benign cases/auto_contrast (28).jpg,0,0,0.9999956,1.7980298e-09,4.405266e-06
+Benign cases/auto_contrast (3).jpg,0,0,0.99998045,1.6595553e-05,2.9529003e-06
+Benign cases/auto_contrast (40).jpg,0,0,0.999974,4.573767e-07,2.5514815e-05
+Benign cases/auto_contrast (43).jpg,0,0,0.999995,7.1570895e-07,4.312932e-06
+Benign cases/auto_contrast (50).jpg,0,0,0.9999485,3.69483e-11,5.1541996e-05
+Benign cases/auto_contrast (51).jpg,0,0,0.9999311,5.0264583e-07,6.839315e-05
+Benign cases/auto_contrast (53).jpg,0,0,1.0,1.0204769e-10,1.9001979e-08
+Benign cases/auto_contrast (55).jpg,0,0,0.9999999,9.955416e-11,1.2078868e-07
+Benign cases/auto_contrast (58).jpg,0,0,0.9997069,2.8600834e-07,0.0002927871
+Benign cases/auto_contrast (6).jpg,0,0,1.0,7.118833e-11,1.9564588e-09
+Benign cases/auto_contrast (61).jpg,0,0,0.999607,8.719711e-06,0.00038431532
+Benign cases/auto_contrast (69).jpg,0,0,0.99999857,2.567118e-11,1.4281362e-06
+Benign cases/auto_contrast (71).jpg,0,0,0.9999876,1.1453453e-09,1.2351925e-05
+Benign cases/auto_contrast (79).jpg,0,0,0.9999989,2.1736969e-07,7.752155e-07
+Benign cases/auto_contrast (80).jpg,0,0,1.0,1.615235e-08,2.5044177e-08
+Benign cases/auto_contrast (85).jpg,0,0,0.99998176,1.4569912e-07,1.8064597e-05
+Benign cases/auto_contrast (89).jpg,0,0,0.9996755,6.5568033e-06,0.0003179405
+Benign cases/auto_contrast (9).jpg,0,0,0.99999964,1.4422565e-07,2.5364926e-07
+Benign cases/auto_contrast (94).jpg,0,0,0.9999981,1.5646024e-06,3.1158459e-07
+Benign cases/colorjitter (101).jpg,0,0,0.9996045,5.599836e-08,0.00039553468
+Benign cases/colorjitter (105).jpg,0,0,0.98692596,4.2492226e-07,0.013073534
+Benign cases/colorjitter (106).jpg,0,0,0.99998116,7.2558473e-06,1.1509277e-05
+Benign cases/colorjitter (111).jpg,0,0,0.9999937,7.3603513e-07,5.6126155e-06
+Benign cases/colorjitter (112).jpg,0,0,0.99989045,1.2620917e-05,9.695707e-05
+Benign cases/colorjitter (114).jpg,0,0,0.9928443,0.0006916158,0.006464018
+Benign cases/colorjitter (119).jpg,0,0,1.0,4.555869e-08,1.3851934e-08
+Benign cases/colorjitter (3).jpg,0,0,0.9969881,6.904521e-06,0.003005058
+Benign cases/colorjitter (31).jpg,0,0,0.99991226,1.28445e-10,8.772959e-05
+Benign cases/colorjitter (38).jpg,0,0,0.99928695,0.0004930944,0.00021998267
+Benign cases/colorjitter (57).jpg,0,0,0.99997663,1.4860403e-07,2.3254885e-05
+Benign cases/colorjitter (61).jpg,0,0,0.9999143,5.478806e-05,3.0928488e-05
+Benign cases/colorjitter (66).jpg,0,0,0.9999975,1.4743331e-06,1.0692726e-06
+Benign cases/colorjitter (69).jpg,0,0,0.9945697,0.0002670765,0.00516308
+Benign cases/colorjitter (7).jpg,0,0,0.9982632,0.0017340396,2.8528073e-06
+Benign cases/colorjitter (72).jpg,0,0,0.9999862,4.8622455e-06,8.952919e-06
+Benign cases/colorjitter (75).jpg,0,0,0.9999999,4.8590367e-09,7.31433e-08
+Benign cases/colorjitter (76).jpg,0,0,0.9977818,4.1875915e-05,0.0021762827
+Benign cases/colorjitter (8).jpg,0,0,0.9988091,5.9069833e-07,0.001190268
+Benign cases/colorjitter (88).jpg,0,0,0.9923024,0.00061742205,0.0070802784
+Benign cases/colorjitter (90).jpg,0,0,1.0,6.1572925e-10,1.5050162e-08
+Benign cases/contour_crop (100).jpg,0,0,0.99999166,1.2324334e-07,8.180258e-06
+Benign cases/contour_crop (103).jpg,0,0,0.9999988,9.755298e-10,1.1506116e-06
+Benign cases/contour_crop (20).jpg,0,0,0.9999999,6.007867e-11,6.750857e-08
+Benign cases/contour_crop (33).jpg,0,2,0.1753343,0.0017764659,0.8228892
+Benign cases/contour_crop (37).jpg,0,0,0.9991697,3.5085355e-07,0.00082996924
+Benign cases/contour_crop (38).jpg,0,0,0.99990404,8.26623e-05,1.3295193e-05
+Benign cases/contour_crop (41).jpg,0,0,0.9999596,8.940058e-11,4.0412804e-05
+Benign cases/contour_crop (45).jpg,0,0,0.9340796,3.3208655e-06,0.06591708
+Benign cases/contour_crop (53).jpg,0,0,0.99993205,1.7824065e-06,6.6146764e-05
+Benign cases/contour_crop (56).jpg,0,0,0.95258063,2.918429e-06,0.047416452
+Benign cases/contour_crop (57).jpg,0,0,0.9991697,3.5085355e-07,0.00082996924
+Benign cases/contour_crop (59).jpg,0,0,0.9999124,2.746312e-09,8.7572196e-05
+Benign cases/contour_crop (63).jpg,0,0,0.99281436,1.0197475e-06,0.007184584
+Benign cases/contour_crop (64).jpg,0,2,0.394896,2.0755783e-06,0.60510194
+Benign cases/contour_crop (7).jpg,0,0,0.9889398,1.9293727e-06,0.01105827
+Benign cases/contour_crop (71).jpg,0,2,0.394896,2.0755783e-06,0.60510194
+Benign cases/contour_crop (73).jpg,0,0,0.89714766,1.0391211e-05,0.102841906
+Benign cases/contour_crop (75).jpg,0,0,0.98351187,2.6159447e-07,0.01648787
+Benign cases/contour_crop (79).jpg,0,0,0.9998578,1.2488972e-10,0.00014214775
+Benign cases/contour_crop (80).jpg,0,2,0.208907,8.002776e-06,0.79108506
+Benign cases/contour_crop (81).jpg,0,0,0.98309934,4.2466663e-06,0.016896352
+Benign cases/contour_crop (87).jpg,0,0,0.9025974,0.00017997774,0.09722258
+Benign cases/contour_crop (89).jpg,0,0,0.9689106,2.0324685e-06,0.031087358
+Benign cases/contour_crop (9).jpg,0,0,0.8158564,1.2572485e-06,0.18414228
+Benign cases/contour_crop (91).jpg,0,0,0.9976769,2.3360882e-07,0.0023229234
+Benign cases/contour_crop (93).jpg,0,0,0.68974024,0.00016465067,0.3100951
+Benign cases/contour_crop (96).jpg,0,2,0.26182124,9.915139e-08,0.7381786
+Benign cases/contour_crop (98).jpg,0,0,0.83893293,0.00022635682,0.16084076
+Benign cases/gaussian_blur (102).jpg,0,0,0.9911612,4.2101972e-05,0.008796699
+Benign cases/gaussian_blur (108).jpg,0,0,0.9975999,1.9363658e-07,0.0023998288
+Benign cases/gaussian_blur (110).jpg,0,0,1.0,2.8175315e-09,6.2259082e-09
+Benign cases/gaussian_blur (114).jpg,0,0,0.99980503,4.825328e-06,0.00019020266
+Benign cases/gaussian_blur (118).jpg,0,0,0.99995744,2.2609458e-05,1.9949828e-05
+Benign cases/gaussian_blur (13).jpg,0,0,0.99999964,1.3366275e-07,2.0826131e-07
+Benign cases/gaussian_blur (15).jpg,0,0,0.9941248,4.235238e-06,0.0058709406
+Benign cases/gaussian_blur (21).jpg,0,0,0.9846372,2.9928982e-05,0.01533282
+Benign cases/gaussian_blur (32).jpg,0,0,0.99954,0.0001227179,0.0003373402
+Benign cases/gaussian_blur (43).jpg,0,0,0.99984753,1.1123817e-06,0.00015133095
+Benign cases/gaussian_blur (44).jpg,0,0,0.9678905,0.000114606635,0.031994987
+Benign cases/gaussian_blur (46).jpg,0,0,0.9978454,0.0018347051,0.00031983407
+Benign cases/gaussian_blur (47).jpg,0,0,0.95373535,0.0041703754,0.042094246
+Benign cases/gaussian_blur (50).jpg,0,0,0.9999764,1.0492547e-05,1.3153939e-05
+Benign cases/gaussian_blur (52).jpg,0,0,0.9999999,4.886486e-11,7.6907604e-08
+Benign cases/gaussian_blur (53).jpg,0,0,0.99996996,2.4714627e-08,2.999203e-05
+Benign cases/gaussian_blur (56).jpg,0,0,0.9997639,9.002393e-05,0.00014606195
+Benign cases/gaussian_blur (66).jpg,0,0,0.9986546,0.00017667969,0.001168757
+Benign cases/gaussian_blur (71).jpg,0,0,0.9991549,4.634298e-08,0.0008450409
+Benign cases/gaussian_blur (85).jpg,0,0,0.99999714,1.890286e-06,1.010879e-06
+Benign cases/gaussian_blur (90).jpg,0,0,0.99968314,1.667429e-07,0.0003167393
+Benign cases/gaussian_blur (92).jpg,0,0,0.99994874,1.5225577e-05,3.596785e-05
+Benign cases/hist_equalize (1).jpg,0,0,1.0,2.359631e-15,3.3608107e-09
+Benign cases/hist_equalize (10).jpg,0,0,1.0,1.8130569e-08,4.396578e-09
+Benign cases/hist_equalize (109).jpg,0,0,0.9999995,3.4359509e-09,5.0767187e-07
+Benign cases/hist_equalize (17).jpg,0,0,0.9999995,2.9297106e-10,4.7989784e-07
+Benign cases/hist_equalize (25).jpg,0,0,0.9993131,7.06389e-11,0.0006868961
+Benign cases/hist_equalize (30).jpg,0,0,0.99998486,8.4408504e-12,1.517125e-05
+Benign cases/hist_equalize (32).jpg,0,0,1.0,1.3459289e-12,6.540732e-09
+Benign cases/hist_equalize (46).jpg,0,0,0.9984326,7.804699e-09,0.001567465
+Benign cases/hist_equalize (48).jpg,0,0,0.99999964,4.267172e-13,3.6523818e-07
+Benign cases/hist_equalize (49).jpg,0,0,0.9999777,4.148625e-13,2.2301476e-05
+Benign cases/hist_equalize (53).jpg,0,0,0.9999999,1.534631e-10,1.608213e-07
+Benign cases/hist_equalize (58).jpg,0,0,0.9999912,7.9651945e-06,7.8732864e-07
+Benign cases/hist_equalize (6).jpg,0,0,1.0,5.81436e-14,4.081055e-10
+Benign cases/hist_equalize (68).jpg,0,0,0.9999993,1.0924201e-11,7.647454e-07
+Benign cases/hist_equalize (71).jpg,0,0,1.0,4.965808e-10,9.91234e-09
+Benign cases/hist_equalize (74).jpg,0,0,1.0,2.9969122e-10,1.1900936e-08
+Benign cases/hist_equalize (78).jpg,0,0,0.9999993,2.6525793e-10,6.900017e-07
+Benign cases/hist_equalize (85).jpg,0,0,0.9988011,2.2150397e-09,0.001198907
+Benign cases/horizontal_flip (105).jpg,0,0,0.9855226,1.304743e-09,0.014477426
+Benign cases/horizontal_flip (112).jpg,0,0,0.99994874,1.862983e-08,5.1242157e-05
+Benign cases/horizontal_flip (117).jpg,0,0,0.9991394,1.4921053e-05,0.0008456768
+Benign cases/horizontal_flip (118).jpg,0,0,0.99712175,6.421428e-06,0.0028718007
+Benign cases/horizontal_flip (12).jpg,0,0,0.99774504,1.4212013e-05,0.0022408545
+Benign cases/horizontal_flip (13).jpg,0,0,0.99999964,3.0129576e-11,3.416699e-07
+Benign cases/horizontal_flip (14).jpg,0,0,0.9926762,4.8915913e-06,0.007318938
+Benign cases/horizontal_flip (15).jpg,0,0,0.99544454,0.0001885965,0.004366957
+Benign cases/horizontal_flip (25).jpg,0,0,0.9994276,2.3776865e-05,0.00054856343
+Benign cases/horizontal_flip (30).jpg,0,0,0.9841949,0.0065593496,0.0092458315
+Benign cases/horizontal_flip (31).jpg,0,0,0.9999138,6.574667e-06,7.957863e-05
+Benign cases/horizontal_flip (40).jpg,0,0,0.99977297,7.0499914e-06,0.00022001684
+Benign cases/horizontal_flip (42).jpg,0,0,0.99987316,9.9052116e-08,0.00012669558
+Benign cases/horizontal_flip (43).jpg,0,0,0.9999933,7.202243e-08,6.561528e-06
+Benign cases/horizontal_flip (46).jpg,0,0,0.9999174,6.2498107e-06,7.637376e-05
+Benign cases/horizontal_flip (52).jpg,0,0,0.993626,1.7668173e-05,0.006356359
+Benign cases/horizontal_flip (66).jpg,0,0,0.99953866,3.8664817e-07,0.00046103538
+Benign cases/horizontal_flip (72).jpg,0,0,0.99712,4.3941841e-07,0.0028795511
+Benign cases/horizontal_flip (79).jpg,0,0,0.99958163,2.3252517e-06,0.0004159842
+Benign cases/horizontal_flip (80).jpg,0,0,1.0,1.8074858e-10,1.75562e-08
+Benign cases/horizontal_flip (82).jpg,0,0,0.9928827,0.0020500442,0.0050672665
+Benign cases/horizontal_flip (87).jpg,0,0,0.99993896,3.0686667e-10,6.107679e-05
+Benign cases/horizontal_flip (88).jpg,0,0,0.9995833,0.00031616355,0.00010053854
+Benign cases/rotate (116).jpg,0,0,0.9994943,1.0584914e-05,0.0004950418
+Benign cases/rotate (120).jpg,0,0,0.9999958,1.849306e-08,4.118114e-06
+Benign cases/rotate (13).jpg,0,0,1.0,1.6830372e-10,3.093881e-09
+Benign cases/rotate (14).jpg,0,0,0.9999194,2.5937454e-05,5.465099e-05
+Benign cases/rotate (23).jpg,0,0,0.9996463,2.4544644e-07,0.00035348115
+Benign cases/rotate (24).jpg,0,0,0.959577,3.788911e-06,0.040419165
+Benign cases/rotate (29).jpg,0,0,0.99943215,5.3819505e-05,0.00051397097
+Benign cases/rotate (30).jpg,0,0,1.0,5.1140664e-10,1.1535905e-08
+Benign cases/rotate (36).jpg,0,0,0.99994755,1.0500999e-06,5.1328865e-05
+Benign cases/rotate (40).jpg,0,0,0.99999976,5.2729273e-08,2.65663e-07
+Benign cases/rotate (42).jpg,0,0,0.9999473,3.023459e-05,2.244561e-05
+Benign cases/rotate (48).jpg,0,0,0.99743086,1.1846053e-05,0.0025572742
+Benign cases/rotate (62).jpg,0,0,0.9999567,3.331865e-05,9.84534e-06
+Benign cases/rotate (67).jpg,0,0,0.99985933,5.298385e-05,8.763389e-05
+Benign cases/rotate (70).jpg,0,0,0.9984149,1.0873224e-07,0.001584952
+Benign cases/rotate (71).jpg,0,0,0.9993327,1.7135799e-06,0.00066555274
+Benign cases/rotate (80).jpg,0,0,0.9868774,0.012882574,0.00024005248
+Benign cases/rotate (81).jpg,0,0,0.9999994,5.333486e-07,9.969032e-08
+Benign cases/rotate (86).jpg,0,0,0.9902891,5.370466e-09,0.009710884
+Benign cases/rotate (87).jpg,0,0,0.99040496,0.0024183083,0.0071766963
+Benign cases/rotate (97).jpg,0,0,0.99977154,7.3845166e-07,0.00022771742
+Benign cases/rotate (98).jpg,0,0,0.99855584,0.00015944448,0.0012848271
+Benign cases/sharpen (110).jpg,0,0,0.9999902,1.1054728e-07,9.6088215e-06
+Benign cases/sharpen (119).jpg,0,0,0.99917465,0.0008220429,3.3392103e-06
+Benign cases/sharpen (16).jpg,0,0,0.9999598,1.0961325e-06,3.9115057e-05
+Benign cases/sharpen (22).jpg,0,0,0.99996305,5.880943e-06,3.114106e-05
+Benign cases/sharpen (27).jpg,0,0,0.9970893,4.5857592e-05,0.0028648756
+Benign cases/sharpen (3).jpg,0,0,0.9997458,2.3010766e-06,0.0002519701
+Benign cases/sharpen (35).jpg,0,0,0.91016185,0.015725007,0.07411314
+Benign cases/sharpen (36).jpg,0,0,0.9990583,0.00080251205,0.0001392602
+Benign cases/sharpen (45).jpg,0,0,0.9937197,1.9087403e-07,0.006280085
+Benign cases/sharpen (47).jpg,0,0,0.999451,0.0005269753,2.1999309e-05
+Benign cases/sharpen (5).jpg,0,0,0.9999598,1.0961325e-06,3.9115057e-05
+Benign cases/sharpen (53).jpg,0,0,0.99999034,4.337322e-06,5.3755284e-06
+Benign cases/sharpen (58).jpg,0,0,0.9999974,6.354523e-10,2.6136927e-06
+Benign cases/sharpen (62).jpg,0,0,0.9993131,0.0005150485,0.00017181509
+Benign cases/sharpen (66).jpg,0,0,0.99996364,3.130034e-05,5.0009853e-06
+Benign cases/sharpen (68).jpg,0,0,0.9802096,1.6937704e-05,0.01977349
+Benign cases/sharpen (93).jpg,0,0,0.99336845,0.00037446557,0.006257095
+Benign cases/vertical_flip (101).jpg,0,0,0.55954385,0.0035198664,0.43693632
+Benign cases/vertical_flip (110).jpg,0,0,0.99999535,7.7864584e-08,4.578855e-06
+Benign cases/vertical_flip (112).jpg,0,0,0.96606034,1.44411615e-05,0.033925254
+Benign cases/vertical_flip (114).jpg,0,0,0.8975118,5.648881e-05,0.10243172
+Benign cases/vertical_flip (115).jpg,0,2,0.41465452,0.012910784,0.5724347
+Benign cases/vertical_flip (12).jpg,0,0,0.9997757,1.9845363e-08,0.00022428759
+Benign cases/vertical_flip (120).jpg,0,0,0.9217144,0.00036642764,0.07791913
+Benign cases/vertical_flip (17).jpg,0,2,0.026013391,2.0931595e-06,0.9739845
+Benign cases/vertical_flip (18).jpg,0,0,0.99987984,9.2484435e-05,2.7621905e-05
+Benign cases/vertical_flip (23).jpg,0,2,0.2858703,0.001196622,0.71293306
+Benign cases/vertical_flip (24).jpg,0,2,0.30574,0.0015741925,0.6926858
+Benign cases/vertical_flip (25).jpg,0,2,0.26220024,8.138971e-06,0.7377916
+Benign cases/vertical_flip (32).jpg,0,0,0.961455,1.424021e-05,0.038530886
+Benign cases/vertical_flip (33).jpg,0,2,0.018740973,5.4097894e-05,0.98120487
+Benign cases/vertical_flip (36).jpg,0,0,0.70934,4.3439056e-07,0.29065955
+Benign cases/vertical_flip (40).jpg,0,0,0.98356485,3.0122475e-05,0.016405093
+Benign cases/vertical_flip (53).jpg,0,2,0.006809212,2.9141953e-10,0.9931908
+Benign cases/vertical_flip (56).jpg,0,0,0.8384305,0.0014803723,0.1600892
+Benign cases/vertical_flip (59).jpg,0,0,0.99999547,1.655277e-06,2.8758654e-06
+Benign cases/vertical_flip (60).jpg,0,0,0.9951185,2.7098054e-07,0.0048812567
+Benign cases/vertical_flip (68).jpg,0,0,0.67623216,0.007770279,0.31599754
+Benign cases/vertical_flip (70).jpg,0,0,0.90745145,1.5910806e-05,0.092532665
+Benign cases/vertical_flip (73).jpg,0,2,0.22006151,0.00028349922,0.779655
+Benign cases/vertical_flip (74).jpg,0,0,0.8384305,0.0014803723,0.1600892
+Benign cases/vertical_flip (78).jpg,0,0,0.9824306,5.231562e-08,0.017569484
+Benign cases/vertical_flip (8).jpg,0,0,0.9603937,1.8579419e-06,0.039604407
+Benign cases/vertical_flip (82).jpg,0,0,0.94276553,0.006848996,0.050385565
+Benign cases/vertical_flip (86).jpg,0,0,0.9632659,4.6843232e-07,0.036733594
+Benign cases/vertical_flip (9).jpg,0,0,0.99569017,9.188292e-09,0.0043097823
+Benign cases/vertical_flip (90).jpg,0,2,0.46369028,0.00024760232,0.5360621
+Benign cases/vertical_flip (92).jpg,0,0,0.78730613,6.555608e-06,0.21268733
+Benign cases/vertical_flip (93).jpg,0,2,0.41465452,0.012910784,0.5724347
+Benign cases/vertical_flip (94).jpg,0,0,0.995663,4.3365162e-05,0.0042936774
+Benign cases/vertical_flip (96).jpg,0,0,0.99987423,1.5222526e-05,0.00011045982
+Benign cases/vertical_flip (97).jpg,0,0,0.71165705,1.0720982e-07,0.2883429
+Benign cases/vertical_flip (98).jpg,0,2,0.30756626,0.003321612,0.6891122
+Benign cases/vertical_flip (99).jpg,0,0,0.519532,0.0047220765,0.4757459
+Malignant cases/Malignant case (10).jpg,1,1,3.8541828e-08,1.0,2.6118963e-09
+Malignant cases/Malignant case (104).jpg,1,1,3.334016e-08,1.0,3.8513057e-10
+Malignant cases/Malignant case (110).jpg,1,1,9.204368e-06,0.9994437,0.0005471294
+Malignant cases/Malignant case (111).jpg,1,1,7.1961914e-08,0.9999918,8.090718e-06
+Malignant cases/Malignant case (12).jpg,1,1,1.283282e-10,1.0,1.1662918e-08
+Malignant cases/Malignant case (134).jpg,1,1,2.9902185e-05,0.99806565,0.0019045108
+Malignant cases/Malignant case (138).jpg,1,1,3.8541828e-08,1.0,2.6118963e-09
+Malignant cases/Malignant case (145).jpg,1,1,1.355446e-15,1.0,1.2424159e-12
+Malignant cases/Malignant case (148).jpg,1,1,4.3189914e-07,0.9999994,1.1893435e-07
+Malignant cases/Malignant case (149).jpg,1,1,1.04340735e-07,0.9999994,5.3524775e-07
+Malignant cases/Malignant case (154).jpg,1,1,1.9034488e-11,1.0,9.362345e-12
+Malignant cases/Malignant case (155).jpg,1,1,7.836538e-09,1.0,1.9019664e-09
+Malignant cases/Malignant case (157).jpg,1,1,4.851888e-09,1.0,4.3286658e-08
+Malignant cases/Malignant case (158).jpg,1,1,4.9542304e-09,1.0,1.6182634e-08
+Malignant cases/Malignant case (169).jpg,1,1,1.17325236e-07,0.9999808,1.9054885e-05
+Malignant cases/Malignant case (179).jpg,1,1,4.1099568e-08,0.9999969,3.07189e-06
+Malignant cases/Malignant case (183).jpg,1,1,0.00063962943,0.99560875,0.0037516821
+Malignant cases/Malignant case (186).jpg,1,1,1.17202e-09,1.0,1.2901969e-08
+Malignant cases/Malignant case (189).jpg,1,1,1.5535786e-08,1.0,3.0733673e-08
+Malignant cases/Malignant case (19).jpg,1,1,5.832148e-06,0.9949362,0.0050579864
+Malignant cases/Malignant case (2).jpg,1,1,2.8308374e-08,0.99999976,2.4277682e-07
+Malignant cases/Malignant case (201).jpg,1,1,5.740667e-12,1.0,1.3902162e-13
+Malignant cases/Malignant case (205).jpg,1,1,2.6075327e-07,0.99999964,1.0702661e-07
+Malignant cases/Malignant case (207).jpg,1,1,4.186457e-06,0.9999273,6.8526795e-05
+Malignant cases/Malignant case (216).jpg,1,1,3.181747e-08,1.0,4.475017e-08
+Malignant cases/Malignant case (217).jpg,1,1,4.202389e-08,0.99999976,2.4891602e-07
+Malignant cases/Malignant case (220).jpg,1,1,1.8601915e-05,0.9997228,0.00025855817
+Malignant cases/Malignant case (223).jpg,1,1,1.7730676e-09,1.0,1.7357856e-08
+Malignant cases/Malignant case (226).jpg,1,1,1.49452e-08,0.9999976,2.3753073e-06
+Malignant cases/Malignant case (227).jpg,1,1,6.5943295e-10,1.0,3.8051482e-08
+Malignant cases/Malignant case (228).jpg,1,2,0.065901026,0.008057017,0.9260419
+Malignant cases/Malignant case (23).jpg,1,1,4.0111515e-11,1.0,2.8927274e-09
+Malignant cases/Malignant case (230).jpg,1,1,0.005692906,0.98036546,0.013941632
+Malignant cases/Malignant case (244).jpg,1,1,7.376053e-13,1.0,2.0176067e-11
+Malignant cases/Malignant case (246).jpg,1,1,1.5613236e-11,1.0,3.5708473e-14
+Malignant cases/Malignant case (257).jpg,1,1,1.7349135e-08,0.99996686,3.3107084e-05
+Malignant cases/Malignant case (26).jpg,1,1,0.0066789463,0.9678267,0.025494318
+Malignant cases/Malignant case (267).jpg,1,1,1.6815418e-08,0.999997,3.0187673e-06
+Malignant cases/Malignant case (268).jpg,1,1,1.1425023e-08,0.99999654,3.4589002e-06
+Malignant cases/Malignant case (27).jpg,1,1,8.974387e-07,0.9999745,2.449734e-05
+Malignant cases/Malignant case (271).jpg,1,1,4.0733134e-08,0.9999999,7.533927e-08
+Malignant cases/Malignant case (274).jpg,1,1,1.6338423e-06,0.9990509,0.0009474401
+Malignant cases/Malignant case (276).jpg,1,1,3.6776109e-09,0.9999913,8.757981e-06
+Malignant cases/Malignant case (278).jpg,1,1,1.6886514e-10,1.0,7.8218837e-10
+Malignant cases/Malignant case (285).jpg,1,1,3.5371426e-07,0.9999981,1.5508683e-06
+Malignant cases/Malignant case (288).jpg,1,1,5.5958488e-05,0.99994254,1.5858238e-06
+Malignant cases/Malignant case (295).jpg,1,2,0.0021681879,0.06629196,0.9315399
+Malignant cases/Malignant case (297).jpg,1,1,0.00026840868,0.9964849,0.0032466643
+Malignant cases/Malignant case (300).jpg,1,1,3.075109e-07,0.9999994,2.5767062e-07
+Malignant cases/Malignant case (304).jpg,1,1,5.151924e-06,0.9999871,7.791461e-06
+Malignant cases/Malignant case (305).jpg,1,1,2.6222715e-06,0.9999956,1.7620972e-06
+Malignant cases/Malignant case (31).jpg,1,1,1.9946701e-06,0.9999567,4.126277e-05
+Malignant cases/Malignant case (321).jpg,1,1,9.2559134e-07,0.9999635,3.557752e-05
+Malignant cases/Malignant case (322).jpg,1,1,5.247599e-07,0.9999907,8.7641e-06
+Malignant cases/Malignant case (328).jpg,1,1,0.0009163046,0.99578434,0.0032993807
+Malignant cases/Malignant case (329).jpg,1,1,6.271403e-05,0.9998468,9.043679e-05
+Malignant cases/Malignant case (330).jpg,1,1,0.0049191196,0.99493414,0.0001466882
+Malignant cases/Malignant case (335).jpg,1,1,0.0008265501,0.99917287,6.3686514e-07
+Malignant cases/Malignant case (354).jpg,1,1,2.00382e-08,0.9999987,1.335717e-06
+Malignant cases/Malignant case (356).jpg,1,1,3.671461e-05,0.9993487,0.0006145829
+Malignant cases/Malignant case (362).jpg,1,1,0.00011241206,0.9674644,0.03242315
+Malignant cases/Malignant case (381).jpg,1,1,1.2803392e-06,0.9999987,8.744925e-10
+Malignant cases/Malignant case (386).jpg,1,1,1.0421363e-08,1.0,8.941774e-09
+Malignant cases/Malignant case (390).jpg,1,1,1.5388308e-05,0.9999846,2.9047595e-08
+Malignant cases/Malignant case (393).jpg,1,1,7.780547e-06,0.999992,2.9357037e-07
+Malignant cases/Malignant case (394).jpg,1,1,3.356899e-07,0.99999964,5.728175e-08
+Malignant cases/Malignant case (397).jpg,1,1,2.5996709e-08,0.9999999,7.543101e-08
+Malignant cases/Malignant case (4).jpg,1,1,1.1300271e-07,0.9999994,5.342961e-07
+Malignant cases/Malignant case (40).jpg,1,1,0.0011375285,0.9940696,0.0047929576
+Malignant cases/Malignant case (403).jpg,1,1,9.862519e-08,0.9999999,2.0661297e-08
+Malignant cases/Malignant case (411).jpg,1,1,3.0898498e-10,0.9999995,5.2979306e-07
+Malignant cases/Malignant case (414).jpg,1,1,4.063634e-09,0.9994716,0.00052838924
+Malignant cases/Malignant case (425).jpg,1,1,5.03776e-06,0.9999087,8.6318105e-05
+Malignant cases/Malignant case (428).jpg,1,1,1.7533526e-09,0.9999994,5.597629e-07
+Malignant cases/Malignant case (453).jpg,1,1,3.567386e-08,1.0,4.6419082e-08
+Malignant cases/Malignant case (466).jpg,1,1,5.4090206e-06,0.99829334,0.001701272
+Malignant cases/Malignant case (47).jpg,1,1,6.631955e-05,0.9999316,2.122776e-06
+Malignant cases/Malignant case (470).jpg,1,1,3.1001892e-07,0.99998176,1.7907287e-05
+Malignant cases/Malignant case (474).jpg,1,1,2.174232e-06,0.99999475,3.0613492e-06
+Malignant cases/Malignant case (478).jpg,1,1,1.0371657e-10,0.9999958,4.1909425e-06
+Malignant cases/Malignant case (486).jpg,1,1,2.6669113e-07,0.9999989,7.9087175e-07
+Malignant cases/Malignant case (489).jpg,1,1,1.7372733e-07,0.9999999,3.5124874e-08
+Malignant cases/Malignant case (49).jpg,1,1,8.795802e-07,0.99998176,1.7448083e-05
+Malignant cases/Malignant case (491).jpg,1,1,3.0148475e-09,1.0,2.5781994e-09
+Malignant cases/Malignant case (496).jpg,1,1,0.00017834119,0.9997683,5.339506e-05
+Malignant cases/Malignant case (497).jpg,1,1,0.00012444016,0.99953115,0.00034450373
+Malignant cases/Malignant case (501).jpg,1,1,0.01186837,0.97535396,0.012777673
+Malignant cases/Malignant case (503).jpg,1,1,5.2073442e-08,1.0,7.970256e-10
+Malignant cases/Malignant case (505).jpg,1,1,2.842914e-09,1.0,1.2342032e-09
+Malignant cases/Malignant case (507).jpg,1,1,9.058858e-05,0.99924767,0.0006618024
+Malignant cases/Malignant case (510).jpg,1,1,4.0334487e-09,0.99999976,2.311938e-07
+Malignant cases/Malignant case (512).jpg,1,1,4.9171496e-07,0.9999963,3.2355504e-06
+Malignant cases/Malignant case (513).jpg,1,1,2.0677444e-05,0.99988127,9.8041084e-05
+Malignant cases/Malignant case (519).jpg,1,1,0.0002463187,0.99825937,0.0014942692
+Malignant cases/Malignant case (520).jpg,1,1,2.2414037e-05,0.99989676,8.079345e-05
+Malignant cases/Malignant case (521).jpg,1,1,1.8398767e-06,0.9999938,4.4177827e-06
+Malignant cases/Malignant case (523).jpg,1,0,0.9721228,0.02569817,0.002178996
+Malignant cases/Malignant case (525).jpg,1,1,3.413241e-05,0.9999654,5.1435813e-07
+Malignant cases/Malignant case (528).jpg,1,1,0.0009729701,0.9989592,6.788689e-05
+Malignant cases/Malignant case (53).jpg,1,1,1.5880553e-06,0.99999833,8.0272486e-08
+Malignant cases/Malignant case (535).jpg,1,1,1.1114728e-08,1.0,2.9088554e-09
+Malignant cases/Malignant case (538).jpg,1,2,0.0023849714,0.42103618,0.57657886
+Malignant cases/Malignant case (540).jpg,1,1,6.337976e-07,0.99999774,1.721272e-06
+Malignant cases/Malignant case (543).jpg,1,1,0.0007774674,0.9848952,0.014327244
+Malignant cases/Malignant case (547).jpg,1,1,2.944903e-08,0.9999999,1.4826053e-07
+Malignant cases/Malignant case (550).jpg,1,1,1.0683877e-15,1.0,2.3718696e-14
+Malignant cases/Malignant case (554).jpg,1,1,3.013207e-14,1.0,2.1521937e-14
+Malignant cases/Malignant case (556).jpg,1,1,1.9743522e-08,1.0,8.5053087e-10
+Malignant cases/Malignant case (57).jpg,1,1,2.3317713e-07,0.99999976,3.2438556e-09
+Malignant cases/Malignant case (79).jpg,1,1,1.820418e-05,0.99998105,6.90099e-07
+Malignant cases/Malignant case (8).jpg,1,1,7.836538e-09,1.0,1.9019664e-09
+Malignant cases/Malignant case (81).jpg,1,1,4.0464247e-06,0.9999943,1.6472295e-06
+Malignant cases/Malignant case (82).jpg,1,1,8.218989e-06,0.99998975,2.0224093e-06
+Malignant cases/Malignant case (86).jpg,1,1,4.5536012e-08,0.9999999,6.715464e-08
+Malignant cases/Malignant case (88).jpg,1,1,8.1739396e-05,0.9978759,0.0020423294
+Malignant cases/Malignant case (89).jpg,1,1,6.357e-08,0.9999989,9.0251683e-07
+Malignant cases/Malignant case (91).jpg,1,1,1.6100871e-07,0.9999982,1.6397471e-06
+Malignant cases/Malignant case (92).jpg,1,1,8.409928e-08,0.9999995,4.141391e-07
+Malignant cases/auto_contrast (11).jpg,1,1,1.6120309e-07,0.9999994,4.8390336e-07
+Malignant cases/auto_contrast (17).jpg,1,1,6.670955e-06,0.99994934,4.395761e-05
+Malignant cases/auto_contrast (30).jpg,1,1,9.027754e-12,1.0,1.2750136e-10
+Malignant cases/auto_contrast (36).jpg,1,1,3.6991348e-06,0.9998535,0.00014283064
+Malignant cases/auto_contrast (38).jpg,1,1,0.071555816,0.92356735,0.004876782
+Malignant cases/auto_contrast (45).jpg,1,1,1.0925175e-05,0.99992335,6.562337e-05
+Malignant cases/auto_contrast (46).jpg,1,1,1.2633148e-09,1.0,1.2454256e-10
+Malignant cases/auto_contrast (55).jpg,1,1,1.3648376e-08,0.99999857,1.4046776e-06
+Malignant cases/auto_contrast (71).jpg,1,1,7.8590756e-07,0.9998154,0.00018384139
+Malignant cases/auto_contrast (8).jpg,1,1,1.1438753e-08,0.99999607,3.9778247e-06
+Malignant cases/colorjitter (12).jpg,1,1,9.748466e-06,0.99764246,0.0023477275
+Malignant cases/colorjitter (14).jpg,1,1,8.367139e-09,0.9999994,5.913499e-07
+Malignant cases/colorjitter (28).jpg,1,1,7.435238e-08,0.9999995,3.4754285e-07
+Malignant cases/colorjitter (3).jpg,1,1,1.8716129e-07,0.99999976,4.6400457e-09
+Malignant cases/colorjitter (30).jpg,1,1,2.522505e-08,0.9998016,0.00019842378
+Malignant cases/colorjitter (33).jpg,1,1,5.8979936e-06,0.9998198,0.00017435286
+Malignant cases/colorjitter (35).jpg,1,1,2.699762e-05,0.9999211,5.1948486e-05
+Malignant cases/colorjitter (4).jpg,1,1,7.575929e-09,1.0,3.2134395e-10
+Malignant cases/colorjitter (41).jpg,1,1,4.355706e-12,1.0,5.032745e-10
+Malignant cases/colorjitter (5).jpg,1,1,0.0008015445,0.9989625,0.00023594587
+Malignant cases/colorjitter (53).jpg,1,1,2.640752e-07,0.99999976,1.0517752e-08
+Malignant cases/colorjitter (56).jpg,1,1,3.493083e-08,0.99999917,8.6244194e-07
+Malignant cases/colorjitter (6).jpg,1,1,0.00011298337,0.9998839,3.1198354e-06
+Malignant cases/colorjitter (67).jpg,1,1,8.659784e-08,0.99999666,3.2345245e-06
+Malignant cases/contour_crop (15).jpg,1,1,1.1925032e-05,0.99989355,9.4582276e-05
+Malignant cases/contour_crop (22).jpg,1,1,1.4935079e-05,0.999948,3.7025748e-05
+Malignant cases/contour_crop (27).jpg,1,1,7.464204e-10,0.99999964,3.1635813e-07
+Malignant cases/contour_crop (28).jpg,1,1,1.1145226e-09,0.9999999,1.5128437e-07
+Malignant cases/contour_crop (3).jpg,1,1,2.8871636e-09,0.9999993,6.5905755e-07
+Malignant cases/contour_crop (31).jpg,1,1,1.6955072e-06,0.99994016,5.8207628e-05
+Malignant cases/contour_crop (32).jpg,1,1,2.9157508e-07,0.99891675,0.00108301
+Malignant cases/contour_crop (33).jpg,1,1,0.006851262,0.99314874,3.6343526e-08
+Malignant cases/contour_crop (43).jpg,1,1,4.608708e-06,0.999985,1.038321e-05
+Malignant cases/contour_crop (49).jpg,1,1,8.50794e-06,0.9999535,3.8052494e-05
+Malignant cases/contour_crop (5).jpg,1,1,1.8022229e-13,1.0,1.7050619e-12
+Malignant cases/contour_crop (59).jpg,1,1,1.0178143e-09,1.0,2.4890953e-10
+Malignant cases/contour_crop (60).jpg,1,1,3.1277111e-10,1.0,3.909898e-09
+Malignant cases/contour_crop (61).jpg,1,2,0.47480655,0.0050329124,0.52016056
+Malignant cases/contour_crop (64).jpg,1,1,3.1214962e-09,0.9999999,7.174267e-08
+Malignant cases/contour_crop (70).jpg,1,1,0.03658212,0.9633907,2.725299e-05
+Malignant cases/gaussian_blur (11).jpg,1,1,2.085062e-06,0.99965334,0.00034457986
+Malignant cases/gaussian_blur (18).jpg,1,1,0.00017118396,0.9998242,4.6787554e-06
+Malignant cases/gaussian_blur (24).jpg,1,1,3.0901538e-06,0.99999666,2.928623e-07
+Malignant cases/gaussian_blur (26).jpg,1,1,4.414712e-09,1.0,1.897618e-09
+Malignant cases/gaussian_blur (28).jpg,1,1,5.212918e-08,0.99999976,2.9624587e-07
+Malignant cases/gaussian_blur (32).jpg,1,1,1.2671572e-12,1.0,2.3012837e-12
+Malignant cases/gaussian_blur (33).jpg,1,1,3.765362e-11,1.0,5.8118993e-10
+Malignant cases/gaussian_blur (62).jpg,1,1,3.239784e-11,1.0,7.1230205e-10
+Malignant cases/gaussian_blur (67).jpg,1,1,5.3084197e-08,1.0,1.5185137e-08
+Malignant cases/gaussian_blur (68).jpg,1,1,1.27811e-05,0.9999759,1.12964935e-05
+Malignant cases/gaussian_blur (69).jpg,1,1,2.49563e-05,0.9999653,9.781028e-06
+Malignant cases/gaussian_blur (78).jpg,1,1,0.00030454135,0.9858041,0.013891482
+Malignant cases/gaussian_blur (79).jpg,1,1,1.4334988e-09,1.0,1.6326167e-09
+Malignant cases/horizontal_flip (10).jpg,1,1,1.7966708e-05,0.9999814,5.5224893e-07
+Malignant cases/horizontal_flip (12).jpg,1,1,8.28478e-11,1.0,1.0296076e-13
+Malignant cases/horizontal_flip (18).jpg,1,1,0.003001258,0.99652344,0.00047534375
+Malignant cases/horizontal_flip (22).jpg,1,1,5.106173e-06,0.9999944,4.539461e-07
+Malignant cases/horizontal_flip (24).jpg,1,1,1.7391784e-07,0.99999535,4.5290635e-06
+Malignant cases/horizontal_flip (3).jpg,1,1,2.5512713e-07,0.9999994,3.386758e-07
+Malignant cases/horizontal_flip (44).jpg,1,1,2.4510594e-08,1.0,7.328137e-09
+Malignant cases/horizontal_flip (49).jpg,1,1,8.428939e-09,0.9999999,7.569216e-08
+Malignant cases/horizontal_flip (52).jpg,1,1,2.0722796e-08,0.99999845,1.5550779e-06
+Malignant cases/horizontal_flip (53).jpg,1,1,4.198194e-11,1.0,4.6552914e-10
+Malignant cases/horizontal_flip (62).jpg,1,1,6.276839e-05,0.99993694,2.0017187e-07
+Malignant cases/horizontal_flip (63).jpg,1,1,6.873867e-06,0.99998784,5.2913624e-06
+Malignant cases/horizontal_flip (68).jpg,1,1,4.1921308e-10,1.0,3.2091737e-08
+Malignant cases/horizontal_flip (69).jpg,1,1,1.5385834e-06,0.99997604,2.2450193e-05
+Malignant cases/horizontal_flip (79).jpg,1,1,0.00022609446,0.99966466,0.0001093165
+Malignant cases/horizontal_flip (8).jpg,1,1,1.6945526e-10,0.9999999,1.3413295e-07
+Malignant cases/rotate (20).jpg,1,1,9.3510215e-14,1.0,8.805675e-14
+Malignant cases/rotate (30).jpg,1,1,4.6258388e-12,1.0,1.21912e-12
+Malignant cases/rotate (36).jpg,1,1,0.00064213667,0.94679594,0.052562013
+Malignant cases/rotate (40).jpg,1,1,2.041575e-08,0.99999964,3.024413e-07
+Malignant cases/rotate (45).jpg,1,1,1.0215625e-12,1.0,4.828431e-12
+Malignant cases/rotate (5).jpg,1,1,1.0401709e-06,0.9999975,1.4820894e-06
+Malignant cases/rotate (54).jpg,1,1,9.653382e-13,1.0,3.3541556e-10
+Malignant cases/rotate (55).jpg,1,1,1.4746082e-05,0.9999672,1.8034812e-05
+Malignant cases/rotate (65).jpg,1,1,0.02532656,0.972369,0.0023043742
+Malignant cases/rotate (68).jpg,1,1,0.00096229615,0.99903643,1.3666489e-06
+Malignant cases/rotate (72).jpg,1,1,0.00090148655,0.9986211,0.00047737028
+Malignant cases/rotate (76).jpg,1,1,0.00038211554,0.9992342,0.00038365865
+Malignant cases/rotate (80).jpg,1,1,2.7450244e-07,0.9999993,4.912782e-07
+Malignant cases/sharpen (11).jpg,1,1,0.4272728,0.5697112,0.003016023
+Malignant cases/sharpen (14).jpg,1,1,0.006734174,0.990131,0.0031348749
+Malignant cases/sharpen (4).jpg,1,1,1.1281814e-08,0.9999999,6.310171e-08
+Malignant cases/sharpen (48).jpg,1,1,2.2123579e-05,0.9999778,1.1792598e-08
+Malignant cases/sharpen (57).jpg,1,1,9.588664e-07,0.9999974,1.6173582e-06
+Malignant cases/sharpen (6).jpg,1,1,9.170108e-09,0.9999999,7.8286675e-08
+Malignant cases/sharpen (61).jpg,1,1,9.3106635e-08,0.9999995,3.2372876e-07
+Malignant cases/sharpen (66).jpg,1,1,1.651966e-05,0.99995446,2.8972398e-05
+Malignant cases/sharpen (68).jpg,1,1,4.664787e-05,0.9996024,0.00035107732
+Malignant cases/sharpen (72).jpg,1,1,3.8439743e-05,0.99989164,7.002077e-05
+Malignant cases/sharpen (73).jpg,1,1,1.9370962e-05,0.9999807,8.881652e-09
+Malignant cases/sharpen (77).jpg,1,1,2.4053898e-08,1.0,5.0480264e-08
+Malignant cases/sharpen (78).jpg,1,1,0.002253905,0.99765694,8.905049e-05
+Malignant cases/sharpen (8).jpg,1,1,2.6317101e-08,1.0,3.626624e-10
+Malignant cases/sharpen (80).jpg,1,1,5.6783462e-15,1.0,8.4766695e-15
+Malignant cases/vertical_flip (15).jpg,1,1,4.4037373e-05,0.999936,2.0056608e-05
+Malignant cases/vertical_flip (16).jpg,1,1,9.536492e-10,1.0,4.339195e-09
+Malignant cases/vertical_flip (18).jpg,1,1,3.791257e-05,0.9999517,1.0381269e-05
+Malignant cases/vertical_flip (23).jpg,1,1,0.00023778016,0.9991372,0.00062511436
+Malignant cases/vertical_flip (35).jpg,1,1,9.413051e-08,0.9999995,3.1677922e-07
+Malignant cases/vertical_flip (39).jpg,1,1,0.0005185323,0.8450983,0.15438312
+Malignant cases/vertical_flip (41).jpg,1,1,0.003975756,0.99493295,0.0010913073
+Malignant cases/vertical_flip (43).jpg,1,1,0.0059834067,0.9577857,0.03623085
+Malignant cases/vertical_flip (44).jpg,1,1,0.06799311,0.56697536,0.36503157
+Malignant cases/vertical_flip (50).jpg,1,2,0.00647221,0.004883778,0.988644
+Malignant cases/vertical_flip (53).jpg,1,1,0.00018576893,0.9993654,0.0004489028
+Malignant cases/vertical_flip (56).jpg,1,1,0.007856882,0.9811732,0.01096996
+Malignant cases/vertical_flip (57).jpg,1,0,0.4118171,0.24919653,0.33898634
+Malignant cases/vertical_flip (60).jpg,1,0,0.5232448,0.0015946046,0.47516057
+Malignant cases/vertical_flip (62).jpg,1,1,4.71417e-07,0.99999547,4.097889e-06
+Malignant cases/vertical_flip (65).jpg,1,1,1.3309829e-05,0.99995816,2.8441622e-05
+Malignant cases/vertical_flip (69).jpg,1,2,0.012095568,0.02740598,0.9604984
+Malignant cases/vertical_flip (72).jpg,1,2,0.024783077,0.0048449766,0.9703719
+Malignant cases/vertical_flip (73).jpg,1,1,0.0010679751,0.9978818,0.0010501811
+Malignant cases/vertical_flip (75).jpg,1,1,0.031691305,0.8596027,0.10870609
+Malignant cases/vertical_flip (76).jpg,1,1,0.00011204292,0.99956304,0.0003249815
+Malignant cases/vertical_flip (77).jpg,1,2,0.013538433,0.04541574,0.9410459
+Malignant cases/vertical_flip (79).jpg,1,1,0.0005796552,0.9989737,0.00044666172
+Malignant cases/vertical_flip (8).jpg,1,0,0.55866355,0.00059536746,0.44074106
+Malignant cases/vertical_flip (80).jpg,1,1,2.6760561e-05,0.9994816,0.00049158547
+Malignant cases/vertical_flip (9).jpg,1,1,1.5080015e-05,0.9952945,0.0046903677
+Normal cases/Normal case (10).jpg,2,2,9.500222e-06,0.00020006995,0.9997905
+Normal cases/Normal case (104).jpg,2,2,7.288778e-05,0.00043256136,0.99949455
+Normal cases/Normal case (110).jpg,2,2,1.6158826e-10,6.3466234e-07,0.9999994
+Normal cases/Normal case (111).jpg,2,2,7.8000134e-10,3.7281282e-08,1.0
+Normal cases/Normal case (112).jpg,2,2,6.896984e-05,2.4573387e-07,0.99993074
+Normal cases/Normal case (12).jpg,2,2,1.994725e-06,0.00023508158,0.99976295
+Normal cases/Normal case (134).jpg,2,2,0.39948875,0.07026961,0.53024167
+Normal cases/Normal case (138).jpg,2,2,0.00036082696,2.3974296e-06,0.99963677
+Normal cases/Normal case (145).jpg,2,2,0.024340056,0.00019978505,0.9754601
+Normal cases/Normal case (148).jpg,2,2,0.0019705282,0.0009801178,0.99704933
+Normal cases/Normal case (149).jpg,2,2,0.00058519014,0.00057885336,0.998836
+Normal cases/Normal case (154).jpg,2,2,0.0008913933,0.00030925943,0.9987993
+Normal cases/Normal case (155).jpg,2,2,0.00017299053,1.9814057e-05,0.9998072
+Normal cases/Normal case (157).jpg,2,2,0.08598419,0.0058171838,0.9081986
+Normal cases/Normal case (158).jpg,2,2,6.3722786e-05,7.0136866e-07,0.9999356
+Normal cases/Normal case (169).jpg,2,2,0.011733585,1.4140842e-07,0.9882663
+Normal cases/Normal case (179).jpg,2,2,1.1394828e-05,9.61701e-06,0.999979
+Normal cases/Normal case (183).jpg,2,2,0.0027207544,1.5402697e-05,0.9972638
+Normal cases/Normal case (185).jpg,2,2,0.00036713877,0.0004999515,0.99913293
+Normal cases/Normal case (186).jpg,2,2,0.00013278214,4.7531776e-05,0.9998197
+Normal cases/Normal case (189).jpg,2,2,1.868612e-05,0.0009887951,0.9989925
+Normal cases/Normal case (19).jpg,2,2,0.00076718454,6.374352e-08,0.99923277
+Normal cases/Normal case (2).jpg,2,0,0.8418664,0.0001367159,0.157997
+Normal cases/Normal case (201).jpg,2,2,8.225326e-06,5.7164843e-06,0.99998605
+Normal cases/Normal case (205).jpg,2,2,3.4430657e-05,5.3799395e-05,0.9999118
+Normal cases/Normal case (207).jpg,2,2,0.016718453,0.0013692183,0.9819124
+Normal cases/Normal case (216).jpg,2,2,8.362279e-06,7.56048e-07,0.99999094
+Normal cases/Normal case (217).jpg,2,2,2.200752e-07,2.909956e-07,0.9999995
+Normal cases/Normal case (220).jpg,2,2,6.8188376e-05,1.7288507e-12,0.9999318
+Normal cases/Normal case (223).jpg,2,2,0.00014407703,9.199496e-09,0.9998559
+Normal cases/Normal case (226).jpg,2,2,0.0009801473,5.4412208e-08,0.99901974
+Normal cases/Normal case (227).jpg,2,2,0.00060640636,1.8401762e-07,0.99939334
+Normal cases/Normal case (228).jpg,2,2,0.0002455093,1.4732952e-06,0.99975306
+Normal cases/Normal case (23).jpg,2,2,0.061499987,0.0017094692,0.9367905
+Normal cases/Normal case (230).jpg,2,1,0.0012691828,0.9959745,0.002756338
+Normal cases/Normal case (244).jpg,2,2,4.926026e-06,1.3578041e-08,0.9999951
+Normal cases/Normal case (246).jpg,2,2,8.441866e-06,4.0363958e-08,0.99999154
+Normal cases/Normal case (252).jpg,2,2,0.0009724612,1.7669412e-06,0.9990258
+Normal cases/Normal case (257).jpg,2,2,0.00054199155,4.5147444e-06,0.9994535
+Normal cases/Normal case (26).jpg,2,2,0.00048176432,4.0278388e-07,0.9995178
+Normal cases/Normal case (267).jpg,2,2,0.0019964816,3.5879068e-05,0.99796766
+Normal cases/Normal case (268).jpg,2,2,0.002040233,4.1002724e-05,0.9979188
+Normal cases/Normal case (27).jpg,2,2,0.0029534956,5.2498893e-07,0.99704593
+Normal cases/Normal case (271).jpg,2,2,8.582014e-06,8.9268565e-07,0.9999906
+Normal cases/Normal case (274).jpg,2,2,2.6627346e-05,7.1001506e-07,0.9999727
+Normal cases/Normal case (276).jpg,2,2,5.328908e-07,4.933099e-07,0.9999989
+Normal cases/Normal case (278).jpg,2,2,2.1224803e-06,3.5195565e-06,0.9999944
+Normal cases/Normal case (285).jpg,2,2,1.14028346e-07,3.195565e-07,0.9999995
+Normal cases/Normal case (288).jpg,2,2,1.6055723e-05,0.0017925937,0.9981913
+Normal cases/Normal case (295).jpg,2,2,6.809437e-09,2.5345335e-08,1.0
+Normal cases/Normal case (300).jpg,2,2,0.0019949842,3.3772696e-05,0.99797124
+Normal cases/Normal case (304).jpg,2,2,4.8839443e-06,7.746337e-05,0.9999176
+Normal cases/Normal case (305).jpg,2,2,0.00017795846,2.4476943e-08,0.9998221
+Normal cases/Normal case (31).jpg,2,2,2.449065e-06,0.012588854,0.98740876
+Normal cases/Normal case (317).jpg,2,2,0.0020108854,7.184783e-06,0.9979819
+Normal cases/Normal case (321).jpg,2,2,1.0347303e-09,3.042601e-08,1.0
+Normal cases/Normal case (328).jpg,2,2,0.0014006635,1.5020928e-05,0.9985844
+Normal cases/Normal case (329).jpg,2,2,0.00079494866,6.408224e-06,0.9991986
+Normal cases/Normal case (330).jpg,2,2,0.000119560435,4.4203793e-07,0.99987996
+Normal cases/Normal case (335).jpg,2,2,0.0003149438,9.0605863e-07,0.9996842
+Normal cases/Normal case (342).jpg,2,2,0.000107129374,1.449103e-07,0.9998927
+Normal cases/Normal case (354).jpg,2,2,0.2628462,0.00052975764,0.73662406
+Normal cases/Normal case (356).jpg,2,2,0.0029045455,1.6835589e-08,0.99709547
+Normal cases/Normal case (362).jpg,2,2,0.0070440834,2.2677723e-06,0.9929536
+Normal cases/Normal case (381).jpg,2,2,0.012454725,0.00042483446,0.98712045
+Normal cases/Normal case (386).jpg,2,2,1.0073479e-06,1.9398037e-08,0.9999989
+Normal cases/Normal case (390).jpg,2,2,1.5323914e-07,2.340948e-10,0.9999999
+Normal cases/Normal case (393).jpg,2,2,5.7492798e-05,4.2215356e-06,0.99993825
+Normal cases/Normal case (394).jpg,2,2,0.0012305237,2.0881187e-05,0.99874854
+Normal cases/Normal case (397).jpg,2,2,0.006764445,7.847592e-06,0.9932278
+Normal cases/Normal case (4).jpg,2,2,0.014763699,0.0037693772,0.98146695
+Normal cases/Normal case (40).jpg,2,2,4.724478e-08,1.3692576e-10,1.0
+Normal cases/Normal case (403).jpg,2,2,0.10323156,0.20218445,0.69458395
+Normal cases/Normal case (411).jpg,2,2,5.738061e-06,2.2356116e-07,0.99999404
+Normal cases/Normal case (414).jpg,2,2,0.39948875,0.07026961,0.53024167
+Normal cases/Normal case (50).jpg,2,2,1.1342861e-05,2.7701776e-07,0.99998844
+Normal cases/Normal case (53).jpg,2,2,0.00039052655,0.00028330134,0.9993262
+Normal cases/Normal case (79).jpg,2,2,1.180611e-06,4.2743034e-07,0.99999845
+Normal cases/Normal case (91).jpg,2,2,2.4105268e-06,5.482941e-06,0.99999213
+Normal cases/Normal case (95).jpg,2,2,3.831752e-06,2.4132209e-05,0.999972
+Normal cases/Normal case (96).jpg,2,2,1.3966521e-06,0.00024333969,0.9997553
+Normal cases/auto_contrast (1).jpg,2,2,3.169657e-06,0.013348925,0.9866479
+Normal cases/auto_contrast (13).jpg,2,2,0.015164941,0.0006304059,0.9842047
+Normal cases/auto_contrast (21).jpg,2,2,0.003113426,3.372621e-06,0.9968832
+Normal cases/auto_contrast (24).jpg,2,0,0.86336696,3.1736693e-07,0.13663277
+Normal cases/auto_contrast (25).jpg,2,2,0.00068180927,1.3248697e-06,0.99931693
+Normal cases/auto_contrast (27).jpg,2,2,0.00042091252,9.681902e-05,0.9994823
+Normal cases/auto_contrast (3).jpg,2,2,0.04411982,1.2817726e-05,0.95586735
+Normal cases/auto_contrast (31).jpg,2,2,0.0002564211,5.535265e-07,0.99974304
+Normal cases/auto_contrast (32).jpg,2,2,1.3383058e-05,4.212886e-06,0.99998236
+Normal cases/auto_contrast (38).jpg,2,2,0.000108896595,3.0882806e-08,0.99989104
+Normal cases/auto_contrast (4).jpg,2,2,0.004894403,0.0015766558,0.9935289
+Normal cases/auto_contrast (41).jpg,2,2,4.5098e-06,4.7580338e-07,0.999995
+Normal cases/auto_contrast (43).jpg,2,2,0.00045031626,0.00017253168,0.9993772
+Normal cases/auto_contrast (47).jpg,2,2,5.494493e-06,1.9679688e-05,0.99997485
+Normal cases/auto_contrast (49).jpg,2,2,0.013298912,5.1334373e-06,0.986696
+Normal cases/auto_contrast (5).jpg,2,2,0.0057343934,5.927325e-05,0.9942063
+Normal cases/auto_contrast (55).jpg,2,2,2.3364077e-05,0.00018493006,0.9997917
+Normal cases/auto_contrast (57).jpg,2,2,0.004195749,3.050774e-06,0.99580115
+Normal cases/auto_contrast (58).jpg,2,2,1.1939858e-06,1.2724107e-09,0.9999988
+Normal cases/auto_contrast (6).jpg,2,2,0.00010774463,0.00013806412,0.99975425
+Normal cases/auto_contrast (61).jpg,2,2,0.0003190494,1.7225069e-06,0.9996792
+Normal cases/auto_contrast (64).jpg,2,2,0.00013666191,2.3412417e-06,0.999861
+Normal cases/auto_contrast (66).jpg,2,2,0.48399922,0.019941308,0.49605948
+Normal cases/auto_contrast (74).jpg,2,2,0.00015972083,1.8849764e-06,0.99983835
+Normal cases/auto_contrast (77).jpg,2,2,2.1486217e-06,0.0012569121,0.998741
+Normal cases/auto_contrast (8).jpg,2,2,0.0013199017,1.8678376e-05,0.9986614
+Normal cases/auto_contrast (83).jpg,2,2,0.00089850585,5.623861e-07,0.9991009
+Normal cases/auto_contrast (87).jpg,2,2,0.0058724945,7.935368e-06,0.99411964
+Normal cases/auto_contrast (90).jpg,2,2,0.023184108,6.0315313e-05,0.97675556
+Normal cases/auto_contrast (92).jpg,2,2,0.0016480146,3.776554e-07,0.9983516
+Normal cases/auto_contrast (99).jpg,2,2,0.08832111,5.6405355e-08,0.91167885
+Normal cases/colorjitter (30).jpg,2,2,0.0011060114,2.2668657e-07,0.9988938
+Normal cases/colorjitter (31).jpg,2,2,0.0010737699,0.00027107634,0.9986551
+Normal cases/colorjitter (33).jpg,2,2,0.00052263594,9.221333e-07,0.9994765
+Normal cases/colorjitter (34).jpg,2,2,0.24943636,3.3801186e-07,0.7505633
+Normal cases/colorjitter (38).jpg,2,2,3.3414308e-05,1.4461145e-05,0.9999521
+Normal cases/colorjitter (4).jpg,2,2,0.0008671387,2.6149122e-05,0.9991067
+Normal cases/colorjitter (40).jpg,2,0,0.997317,0.0008176095,0.0018653908
+Normal cases/colorjitter (43).jpg,2,0,0.73378813,1.6203798e-07,0.26621172
+Normal cases/colorjitter (44).jpg,2,2,0.00023770075,1.856365e-08,0.99976224
+Normal cases/colorjitter (53).jpg,2,2,6.6189416e-05,9.334384e-10,0.99993384
+Normal cases/colorjitter (59).jpg,2,2,0.024380904,0.000116408264,0.97550267
+Normal cases/colorjitter (6).jpg,2,2,7.4986986e-07,4.6259512e-07,0.9999988
+Normal cases/colorjitter (8).jpg,2,2,0.0005027074,0.00026799555,0.9992293
+Normal cases/colorjitter (87).jpg,2,2,1.7701483e-06,7.2591783e-06,0.99999094
+Normal cases/colorjitter (88).jpg,2,2,0.00019044793,1.00661655e-05,0.99979955
+Normal cases/colorjitter (97).jpg,2,0,0.6922505,5.892875e-05,0.3076906
+Normal cases/contour_crop (23).jpg,2,2,0.0005392791,1.2037745e-05,0.9994487
+Normal cases/contour_crop (31).jpg,2,2,0.00029363058,4.311909e-10,0.9997063
+Normal cases/contour_crop (37).jpg,2,2,8.147582e-06,6.325399e-08,0.9999918
+Normal cases/contour_crop (39).jpg,2,2,0.16948467,7.3926053e-06,0.8305079
+Normal cases/contour_crop (52).jpg,2,2,0.040307876,4.122627e-05,0.95965093
+Normal cases/contour_crop (54).jpg,2,0,0.9955987,0.00394687,0.00045439793
+Normal cases/contour_crop (55).jpg,2,2,0.0017161592,2.566184e-07,0.9982836
+Normal cases/contour_crop (58).jpg,2,2,0.0015274698,1.2587849e-06,0.9984712
+Normal cases/contour_crop (6).jpg,2,2,0.050154924,0.07307149,0.87677366
+Normal cases/contour_crop (64).jpg,2,2,0.07052555,0.00033034306,0.9291441
+Normal cases/contour_crop (66).jpg,2,2,0.009455347,1.25938e-05,0.99053204
+Normal cases/contour_crop (78).jpg,2,2,0.000358213,1.0722015e-07,0.99964166
+Normal cases/contour_crop (80).jpg,2,2,1.983244e-05,4.7811777e-06,0.99997544
+Normal cases/contour_crop (84).jpg,2,2,0.00040256392,6.1062675e-09,0.9995975
+Normal cases/contour_crop (91).jpg,2,2,3.5276742e-07,4.0541245e-06,0.9999956
+Normal cases/gaussian_blur (22).jpg,2,2,2.1293918e-05,9.209988e-08,0.99997866
+Normal cases/gaussian_blur (3).jpg,2,2,7.2993257e-06,6.673762e-07,0.999992
+Normal cases/gaussian_blur (34).jpg,2,2,0.00018526686,0.0012142488,0.99860054
+Normal cases/gaussian_blur (35).jpg,2,2,1.5795606e-05,6.5377003e-07,0.99998355
+Normal cases/gaussian_blur (37).jpg,2,2,3.4608559e-06,3.70264e-07,0.9999962
+Normal cases/gaussian_blur (39).jpg,2,2,0.00019293997,0.0008911182,0.9989159
+Normal cases/gaussian_blur (4).jpg,2,2,0.000303989,1.651211e-06,0.99969435
+Normal cases/gaussian_blur (40).jpg,2,2,1.9281517e-05,2.5992886e-08,0.9999807
+Normal cases/gaussian_blur (50).jpg,2,2,0.00064879423,0.000114774615,0.99923646
+Normal cases/gaussian_blur (56).jpg,2,1,0.00088262354,0.9513436,0.047773737
+Normal cases/gaussian_blur (57).jpg,2,2,0.00021170825,2.6615844e-08,0.9997882
+Normal cases/gaussian_blur (62).jpg,2,2,0.0009235789,2.8444106e-07,0.9990761
+Normal cases/gaussian_blur (66).jpg,2,2,0.0038656758,1.3445039e-07,0.99613416
+Normal cases/gaussian_blur (68).jpg,2,2,0.0013409388,9.469192e-08,0.9986589
+Normal cases/gaussian_blur (69).jpg,2,2,4.343013e-05,7.6582844e-05,0.99987996
+Normal cases/gaussian_blur (71).jpg,2,2,0.012872522,4.4414413e-05,0.9870831
+Normal cases/gaussian_blur (78).jpg,2,0,0.8238845,2.16504e-07,0.17611536
+Normal cases/gaussian_blur (98).jpg,2,2,0.009253454,6.5275126e-06,0.99074006
+Normal cases/horizontal_flip (14).jpg,2,2,2.1327216e-05,2.1569005e-05,0.9999571
+Normal cases/horizontal_flip (16).jpg,2,2,0.00030258182,6.273947e-06,0.9996911
+Normal cases/horizontal_flip (18).jpg,2,2,0.0020409606,4.0265678e-07,0.99795866
+Normal cases/horizontal_flip (22).jpg,2,2,0.00013856792,1.4690316e-09,0.99986136
+Normal cases/horizontal_flip (23).jpg,2,2,5.338952e-06,4.5477447e-07,0.99999416
+Normal cases/horizontal_flip (5).jpg,2,2,0.0037421468,7.5080484e-06,0.99625033
+Normal cases/horizontal_flip (52).jpg,2,2,0.017304452,0.022811672,0.9598839
+Normal cases/horizontal_flip (57).jpg,2,2,1.2375518e-05,6.7910766e-09,0.9999876
+Normal cases/horizontal_flip (58).jpg,2,2,4.968825e-06,8.882348e-07,0.99999416
+Normal cases/horizontal_flip (59).jpg,2,2,0.011528288,0.093896315,0.8945754
+Normal cases/horizontal_flip (61).jpg,2,2,1.4687538e-06,6.270436e-07,0.99999785
+Normal cases/horizontal_flip (68).jpg,2,2,1.5212981e-06,0.00016456217,0.99983394
+Normal cases/horizontal_flip (69).jpg,2,2,2.178811e-06,1.5253178e-07,0.9999976
+Normal cases/horizontal_flip (73).jpg,2,2,3.38199e-05,2.3444285e-05,0.9999428
+Normal cases/horizontal_flip (75).jpg,2,2,0.011873538,1.1897021e-06,0.9881252
+Normal cases/horizontal_flip (80).jpg,2,2,0.005982236,8.880167e-07,0.9940169
+Normal cases/horizontal_flip (85).jpg,2,2,2.7284366e-06,3.004612e-11,0.99999726
+Normal cases/horizontal_flip (87).jpg,2,2,0.00082170154,0.00032456417,0.9988537
+Normal cases/rotate (17).jpg,2,2,0.029488921,6.077224e-06,0.97050494
+Normal cases/rotate (21).jpg,2,2,7.825241e-06,3.0280498e-09,0.99999213
+Normal cases/rotate (25).jpg,2,2,0.00012723263,1.0514255e-07,0.9998727
+Normal cases/rotate (26).jpg,2,2,3.500107e-05,1.0858545e-05,0.9999541
+Normal cases/rotate (35).jpg,2,2,0.010786568,1.8353792e-05,0.9891951
+Normal cases/rotate (36).jpg,2,2,0.111523025,0.00011497156,0.888362
+Normal cases/rotate (40).jpg,2,2,3.915891e-05,3.928337e-06,0.99995697
+Normal cases/rotate (41).jpg,2,2,0.084052816,2.0340538e-06,0.9159452
+Normal cases/rotate (43).jpg,2,2,0.00036652986,3.223103e-05,0.9996013
+Normal cases/rotate (52).jpg,2,2,0.015489336,2.594548e-07,0.9845105
+Normal cases/rotate (61).jpg,2,2,0.012451483,7.109164e-06,0.9875414
+Normal cases/rotate (66).jpg,2,2,0.0054333466,0.00020656128,0.99436015
+Normal cases/rotate (85).jpg,2,2,0.00043998842,9.594946e-05,0.9994641
+Normal cases/rotate (86).jpg,2,2,0.20619592,1.5353904e-05,0.7937887
+Normal cases/rotate (9).jpg,2,0,0.8628635,9.2366434e-05,0.13704412
+Normal cases/rotate (90).jpg,2,2,0.0019296549,0.01243838,0.98563194
+Normal cases/rotate (95).jpg,2,2,3.2608525e-05,2.0891548e-06,0.9999653
+Normal cases/sharpen (1).jpg,2,2,0.18419145,0.043344285,0.7724643
+Normal cases/sharpen (19).jpg,2,2,2.1226657e-05,0.0003150389,0.9996637
+Normal cases/sharpen (2).jpg,2,2,0.029161999,0.00040612972,0.97043186
+Normal cases/sharpen (20).jpg,2,2,4.4644543e-07,0.0018979261,0.99810165
+Normal cases/sharpen (22).jpg,2,2,0.00020512886,2.5961856e-07,0.99979466
+Normal cases/sharpen (23).jpg,2,0,0.6365832,0.14671865,0.21669818
+Normal cases/sharpen (31).jpg,2,2,0.03630623,0.00017715512,0.96351665
+Normal cases/sharpen (34).jpg,2,2,0.0031735778,5.923527e-06,0.99682045
+Normal cases/sharpen (36).jpg,2,2,7.9415474e-07,3.576847e-05,0.9999634
+Normal cases/sharpen (4).jpg,2,2,3.0014774e-06,4.4807106e-11,0.999997
+Normal cases/sharpen (49).jpg,2,0,0.71190923,0.00064432557,0.28744647
+Normal cases/sharpen (74).jpg,2,2,0.1456526,0.0055616465,0.84878576
+Normal cases/sharpen (76).jpg,2,2,0.0026216777,0.0018669532,0.9955114
+Normal cases/sharpen (85).jpg,2,2,0.053430203,5.6227134e-05,0.94651353
+Normal cases/sharpen (88).jpg,2,2,1.2613693e-05,5.436172e-09,0.99998736
+Normal cases/sharpen (9).jpg,2,2,5.885737e-06,4.2479456e-08,0.99999404
+Normal cases/sharpen (94).jpg,2,2,5.0195686e-06,6.962268e-07,0.9999943
+Normal cases/sharpen (96).jpg,2,2,6.9417333e-06,0.0006859517,0.99930716
+Normal cases/vertical_flip (12).jpg,2,2,0.023031905,5.5172563e-06,0.97696257
+Normal cases/vertical_flip (15).jpg,2,2,0.1361431,2.0726016e-05,0.8638362
+Normal cases/vertical_flip (16).jpg,2,2,0.0018116764,1.6125232e-09,0.9981883
+Normal cases/vertical_flip (17).jpg,2,0,0.5196168,5.676257e-06,0.4803775
+Normal cases/vertical_flip (18).jpg,2,2,0.44356236,1.2154312e-05,0.55642545
+Normal cases/vertical_flip (24).jpg,2,2,0.02811164,2.5733245e-06,0.9718858
+Normal cases/vertical_flip (29).jpg,2,2,0.07823285,0.0018287154,0.91993845
+Normal cases/vertical_flip (32).jpg,2,0,0.7390755,2.7939468e-05,0.2608966
+Normal cases/vertical_flip (40).jpg,2,2,0.23336871,0.00040281494,0.7662285
+Normal cases/vertical_flip (46).jpg,2,2,0.009899492,3.5625304e-05,0.9900649
+Normal cases/vertical_flip (59).jpg,2,2,0.18459459,1.578987e-05,0.81538963
+Normal cases/vertical_flip (60).jpg,2,0,0.6119882,5.7851095e-05,0.3879539
+Normal cases/vertical_flip (68).jpg,2,2,0.03175158,2.4323128e-05,0.96822405
+Normal cases/vertical_flip (70).jpg,2,2,0.30981952,1.1850639e-06,0.6901793
+Normal cases/vertical_flip (73).jpg,2,2,0.0004143389,8.2843985e-07,0.99958485
+Normal cases/vertical_flip (74).jpg,2,0,0.6830852,9.5925236e-05,0.31681886
+Normal cases/vertical_flip (78).jpg,2,2,0.26248574,0.29323298,0.4442813
+Normal cases/vertical_flip (8).jpg,2,2,0.021249978,1.89252e-06,0.9787481
+Normal cases/vertical_flip (82).jpg,2,2,0.0030659565,0.008241875,0.98869216
+Normal cases/vertical_flip (86).jpg,2,2,0.024234902,0.44106507,0.53470004
+Normal cases/vertical_flip (9).jpg,2,2,0.13378428,1.7353526e-07,0.8662155
+Normal cases/vertical_flip (90).jpg,2,0,0.89492136,0.0092972955,0.095781356
+Normal cases/vertical_flip (92).jpg,2,2,0.029283226,0.00037597868,0.9703408
+Normal cases/vertical_flip (93).jpg,2,2,0.0020129136,3.2509895e-06,0.9979838
+Normal cases/vertical_flip (94).jpg,2,2,0.04792734,0.0004938691,0.95157886
+Normal cases/vertical_flip (96).jpg,2,2,0.042927608,5.269346e-10,0.9570723
+Normal cases/vertical_flip (97).jpg,2,2,0.46290305,1.0683776e-05,0.53708625
+Normal cases/vertical_flip (98).jpg,2,2,0.00013604008,9.272064e-08,0.99986386
+Normal cases/vertical_flip (99).jpg,2,2,0.0008186012,3.0332757e-07,0.9991811

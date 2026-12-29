@@ -1,0 +1,13 @@
+data/raw/
+data/processed/
+*.keras
+*.h5
+*.pt
+*.pth
+.pixi/
+reports/report_files/
+_site/
+__pycache__/
+# pixi environments
+.pixi/*
+!.pixi/config.toml
