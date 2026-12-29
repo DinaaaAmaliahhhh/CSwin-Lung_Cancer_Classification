@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "C-Swin Lung Cancer Classification Reproduction"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: "Amaliah"
+    given-names: "Dina"
+    alias: "DinaaaAmaliahhhh"
+repository-code: "https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification"
