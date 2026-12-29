@@ -1,4 +1,4 @@
-# C-Swin Lung Cancer Classification Reproduction
+# Lung Cancer Classification with C-Swin
 
 A reproducible rebuild of **Yousafzai et al. (2026)** integrating a Convolutional Neural Network (**VGG16**) and an **Improved Swin Transformer (C-Swin)** for 3-class lung cancer CT-scan classification (*Benign*, *Malignant*, and *Normal*).
 
