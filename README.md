@@ -1,5 +1,8 @@
 # Lung Cancer Classification with C-Swin
 
+[![Reproduce](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification/actions/workflows/reproduce.yml/badge.svg)](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification/actions/workflows/reproduce.yml)
+
+
 A reproducible rebuild of **Yousafzai et al. (2026)** integrating a Convolutional Neural Network (**VGG16**) and an **Improved Swin Transformer (C-Swin)** for 3-class lung cancer CT-scan classification (*Benign*, *Malignant*, and *Normal*).
 
 This project separates **GPU training** (executed in Google Colab using a public Kaggle dataset) from **CPU evaluation and reporting** (reproduced locally or via GitHub Actions using **Pixi** and **Quarto** from lightweight prediction/metric artifacts stored in the repository).
