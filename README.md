@@ -1,15 +1,15 @@
-# Lung Cancer Classification with C-Swin
+# Klasifikasi Kanker Paru dengan C-Swin
 
 [![Reproduce](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification/actions/workflows/reproduce.yml/badge.svg)](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification/actions/workflows/reproduce.yml)
 
 
-A reproducible rebuild of **Yousafzai et al. (2026)** integrating a Convolutional Neural Network (**VGG16**) and an **Improved Swin Transformer (C-Swin)** for 3-class lung cancer CT-scan classification (*Benign*, *Malignant*, and *Normal*).
+Implementasi reproduksibel dari penelitian Yousafzai et al. (2026) yang mengintegrasikan *Convolutional Neural Network* (**VGG16**) dan *Improved Swin Transformer* (**C-Swin**) untuk klasifikasi citra CT-scan kanker paru ke dalam 3 kelas (**Benign**, **Malignant**, dan **Normal**).
 
-This project separates **GPU training** (executed in Google Colab using a public Kaggle dataset) from **CPU evaluation and reporting** (reproduced locally or via GitHub Actions using **Pixi** and **Quarto** from lightweight prediction/metric artifacts stored in the repository).
+Proyek ini memisahkan tahap *training* berbasis GPU (dijalankan di Google Colab menggunakan dataset publik Kaggle) dari tahap evaluasi dan pelaporan berbasis CPU (direproduksi secara lokal maupun otomatis melalui GitHub Actions menggunakan Pixi dan Quarto dari artefak metrik ringan yang tersimpan di repositori).
 
 Author: Dina Amaliah (GitHub: [@DinaaaAmaliahhhh](https://github.com/DinaaaAmaliahhhh))
 
-## Publication
+## Publikasi
 
 Yousafzai SN, Nasir IM, Mansour S, Negm N, Alhashmi AA, Alharbi MA, Kim E (2026). A hybrid deep learning approach integrating CNN and transformer for lung cancer classification using CT scans. *Scientific Reports* 16:15420. [https://doi.org/10.1038/s41598-026-41161-7](https://doi.org/10.1038/s41598-026-41161-7). Original code: [https://github.com/Samia-Nawaz/c-swin-for-lung-cancer-calssification](https://github.com/Samia-Nawaz/c-swin-for-lung-cancer-calssification)
 
@@ -39,43 +39,46 @@ Karena pelatihan model *deep learning* (VGG16 + C-Swin Transformer, 100 *epochs*
 | `.github/workflows/` | Alur CI GitHub Actions untuk uji reproduksi otomatis pada setiap *push* |
 
 
-## Reproduce the results
+## Cara Mereproduksi Hasil
 
-Requirements: [Pixi](https://pixi.sh/) and an internet connection, on Linux (`linux-64`), WSL2 Ubuntu, or macOS. No other installation or local GPU is needed to reproduce the evaluation tables, figures, and final report.
+Persyaratan: [Pixi](https://pixi.sh/) dan koneksi internet, pada Linux (`linux-64`), WSL2 Ubuntu, atau macOS. Tidak diperlukan instalasi tambahan maupun GPU lokal untuk mereproduksi tabel evaluasi, grafik, dan laporan akhir.
 
 ```bash
-git clone [https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification.git](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification.git)
+git clone https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification.git
 cd CSwin-Lung_Cancer_Classification
 pixi run reproduce
 ```
 
-`pixi run reproduce` installs the exact software versions in `pixi.lock`, runs `scripts/evaluate_and_plot.py` to generate evaluation tables and figures, and renders the report `reports/report.html` via Quarto. A GitHub Action runs the same command on every push and pull request.
+`pixi run reproduce` akan menginstal versi perangkat lunak yang terkunci di `pixi.lock`, lalu menjalankan seluruh pipeline 4 tahap hingga menghasilkan laporan `reports/report.html` melalui Quarto. GitHub Actions juga menjalankan perintah yang sama secara otomatis pada setiap *push* dan *pull request*.
 
-Other entry points (`pixi task list` shows all):
+Perintah lain yang tersedia (`pixi task list` untuk melihat semua):
 
-| Command | What it does |
+| Perintah | Fungsi |
 | :--- | :--- |
-| `pixi run evaluate` | Runs `scripts/evaluate_and_plot.py` to generate `results/classification_report.csv` and figures in `reports/figures/` |
-| `pixi run report` | Renders `reports/report.qmd` into `reports/report.html` using Quarto and Jupyter |
+| `pixi run validate` | Memverifikasi kelengkapan file inti dan validitas `results/metrics.json` |
+| `pixi run evaluate` | Menjalankan `scripts/evaluate_and_plot.py` untuk membuat `results/classification_report.csv` dan grafik di `reports/figures/` |
+| `pixi run test` | Menjalankan `scripts/03_self_test.py` untuk memvalidasi output CSV dan grafik |
+| `pixi run report` | Merender `reports/report.qmd` menjadi `reports/report.html` menggunakan Quarto |
+
 
 ## Hardware
 
 Any recent laptop or desktop can run the evaluation and reporting pipeline. No GPU is required locally; model training (`notebooks/c_swin_colab_training.ipynb`) was performed on Google Colab with a GPU, while `pixi run reproduce` runs purely on CPU in less than a minute once the Pixi environment is installed.
-
+    
 ## Outputs
 
-| Path | Content |
+| Path | Isi |
 | :--- | :--- |
-| `reports/report.html` | The rendered Quarto report: metrics summary, classification table, figures, and software versions |
-| `results/classification_report.csv` | Per-class test evaluation metrics (precision, recall, f1-score, support) |
-| `results/metrics.json` | Summary metadata and metrics saved from the Google Colab training run |
-| `reports/figures/` | Generated evaluation figures and plots |
+| `reports/report.html` | Laporan Quarto hasil render: ringkasan metrik, tabel klasifikasi, grafik evaluasi, dan versi perangkat lunak |
+| `results/classification_report.csv` | Metrik evaluasi uji per kelas (*precision*, *recall*, *f1-score*, *support*) |
+| `results/metrics.json` | Metadata dan ringkasan metrik yang disimpan dari proses *training* di Google Colab |
+| `reports/figures/` | Grafik dan visualisasi hasil evaluasi |
 
 ## Data
 
-**Dataset (public, Kaggle).** Augmented IQ-OTH/NCCD lung cancer CT-scan dataset (`subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented`), containing three classes: `Benign cases`, `Malignant cases`, and `Normal cases`. Raw CT images are not stored in this repository to keep it lightweight; they are downloaded directly inside `notebooks/c_swin_colab_training.ipynb` using `kagglehub`.
+**Dataset (publik, Kaggle).** *Augmented IQ-OTH/NCCD Lung Cancer CT-Scan Dataset* (`subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented`), yang terdiri dari tiga kelas: `Benign cases`, `Malignant cases`, dan `Normal cases`. Citra CT-scan mentah tidak disimpan di repositori ini agar ukurannya tetap ringan; citra diunduh langsung di dalam `notebooks/c_swin_colab_training.ipynb` menggunakan `kagglehub`.
 
-**Experiment configuration.** Hyperparameters and paths are defined in `config.yaml` (seed `42`, image size `112 × 112`, batch size `32`, `100` epochs, learning rate `0.001`, split ratio `0.7 / 0.1 / 0.2`).
+**Konfigurasi eksperimen.** *Hyperparameter* dan *path* didefinisikan di `config.yaml` (*seed* `42`, ukuran citra `112 × 112`, *batch size* `32`, `100` *epochs*, *learning rate* `0.001`, rasio pembagian data `0.7 / 0.1 / 0.2`).
 
 **Data availability statement.** The CT-scan dataset used in this reproduction is publicly available via Kaggle ([`subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented`](https://www.kaggle.com/datasets/subhajeetdas/iq-othnccd-lung-cancer-dataset-augmented)). The training notebook, evaluation scripts, environment lockfile, and lightweight evaluation artifacts are available at [https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification](https://github.com/DinaaaAmaliahhhh/CSwin-Lung_Cancer_Classification) (code MIT).
 
