@@ -13,6 +13,32 @@ Author: Dina Amaliah (GitHub: [@DinaaaAmaliahhhh](https://github.com/DinaaaAmali
 
 Yousafzai SN, Nasir IM, Mansour S, Negm N, Alhashmi AA, Alharbi MA, Kim E (2026). A hybrid deep learning approach integrating CNN and transformer for lung cancer classification using CT scans. *Scientific Reports* 16:15420. [https://doi.org/10.1038/s41598-026-41161-7](https://doi.org/10.1038/s41598-026-41161-7). Original code: [https://github.com/Samia-Nawaz/c-swin-for-lung-cancer-calssification](https://github.com/Samia-Nawaz/c-swin-for-lung-cancer-calssification)
 
+## Alur Reproduksi (Two-Stage Reproducibility)
+
+Karena pelatihan model *deep learning* (VGG16 + C-Swin Transformer, 100 *epochs*) membutuhkan GPU, repositori ini memisahkan proses menjadi dua tahap utama:
+
+1. **Training GPU (Google Colab):** Pelatihan penuh model dari dataset publik Kaggle (*IQ-OTH/NCCD Lung Cancer Dataset Augmented*) dijalankan melalui `notebooks/c_swin_colab_training.ipynb` dan menyimpan metrik ringkasan ke `results/metrics.json`.
+2. **Reproduksi Evaluasi & Pelaporan CPU (Lokal / GitHub Actions):** Cukup jalankan satu perintah `pixi run reproduce`, yang mengeksekusi 4 tahap otomatis secara berurutan:
+   - **Tahap 1 — `validate` (`scripts/01_validate.py`):** Memverifikasi keberadaan file konfigurasi (`config.yaml`) dan integritas `results/metrics.json`.
+   - **Tahap 2 — `evaluate` (`scripts/evaluate_and_plot.py`):** Menghasilkan ulang tabel metrik klasifikasi (`results/classification_report.csv`) dan grafik evaluasi di `reports/figures/`.
+   - **Tahap 3 — `test` (`scripts/03_self_test.py`):** Menjalankan *self-test* otomatis untuk memastikan tabel CSV dan seluruh grafik `.png` terbentuk dengan benar.
+   - **Tahap 4 — `report` (`quarto render reports/report.qmd`):** Merender laporan akhir interaktif ke `reports/report.html`.
+
+## Struktur Repositori
+
+| Path | Isi |
+| :--- | :--- |
+| `config.yaml` | Konfigurasi terpusat (*random seed*, ukuran citra 112×112, *batch size*, *epochs*) |
+| `pixi.toml`, `pixi.lock` | Manajemen *environment* terkunci dan definisi *task* pipeline |
+| `notebooks/c_swin_colab_training.ipynb` | Kode *training* GPU Google Colab (bersih tanpa output) |
+| `scripts/01_validate.py` | Validasi file inti dan integritas `results/metrics.json` |
+| `scripts/evaluate_and_plot.py` | Skrip evaluasi metrik dan pembuatan grafik visualisasi |
+| `scripts/03_self_test.py` | *Unit test* otomatis untuk memverifikasi output CSV dan grafik |
+| `results/` | Metrik ringkasan (`metrics.json`) dan tabel klasifikasi (`classification_report.csv`) |
+| `reports/` | Sumber laporan Quarto (`report.qmd`), grafik (`figures/`), dan hasil `report.html` |
+| `.github/workflows/` | Alur CI GitHub Actions untuk uji reproduksi otomatis pada setiap *push* |
+
+
 ## Reproduce the results
 
 Requirements: [Pixi](https://pixi.sh/) and an internet connection, on Linux (`linux-64`), WSL2 Ubuntu, or macOS. No other installation or local GPU is needed to reproduce the evaluation tables, figures, and final report.

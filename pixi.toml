@@ -6,9 +6,11 @@ platforms = ['linux-64']
 version = "0.1.0"
 
 [tasks]
+validate = "python scripts/01_validate.py"
 evaluate = "python scripts/evaluate_and_plot.py"
+test = "python scripts/03_self_test.py"
 report = "quarto render reports/report.qmd"
-reproduce = { depends-on = ["evaluate", "report"] }
+reproduce = { depends-on = ["validate", "evaluate", "test", "report"] }
 
 [dependencies]
 python = "3.12.*"
